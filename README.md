@@ -13,31 +13,31 @@
 
 ---
 
-## 👩‍💻 About Me
+##  About Me
 
-- 🎓 Third-year B.Tech Information Technology student at Manipal University Jaipur.
-- 🔭 Currently building an **AI-Based LLM Hallucination Detection & Fact Verification System**.
-- 🌱 Learning AI/ML, LLMs, backend development and APIs.
-- 💬 Ask me about AI/ML, project ideas, or my never-ending battle with Python.
-- ⚡ Fun fact: My code works. Don't ask me how.
-- 🎯 Goal: Build meaningful projects, learn continuously and eventually understand all the code I write.
+-  Third-year B.Tech Information Technology student at Manipal University Jaipur.
+-  Currently building an **AI-Based LLM Hallucination Detection & Fact Verification System**.
+-  Learning AI/ML, LLMs, backend development and APIs.
+-  Ask me about AI/ML, project ideas, or my never-ending battle with Python.
+-  Fun fact: My code works. Don't ask me how.
+-  Goal: Build meaningful projects, learn continuously and eventually understand all the code I write.
 
 ---
 
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 ### 💻 Programming Languages
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,c,java,js&theme=dark" />
 </p>
 
-### 🤖 AI / Machine Learning
+###  AI / Machine Learning
 <p align="center">
   <img src="https://skillicons.dev/icons?i=sklearn,pytorch,numpy,pandas&theme=dark" />
 </p>
 
-### ⚙️ Backend & APIs
+###  Backend & APIs
 <p align="center">
   <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs&theme=dark" />
   <br/><br/>
@@ -47,17 +47,17 @@
   <img src="https://img.shields.io/badge/Streamlit-UI-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" />
 </p>
 
-### 🗄️ Databases
+###  Databases
 <p align="center">
   <img src="https://skillicons.dev/icons?i=mysql,sqlite&theme=dark" />
 </p>
 
-### 🌐 Frontend Development
+###  Frontend Development
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,react&theme=dark" />
 </p>
 
-### 🔧 Tools & Platforms
+###  Tools & Platforms
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 </p>
@@ -65,7 +65,7 @@
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <p align="center">
   <img height="180" src="https://github-readme-stats.vercel.app/api?username=tanishkasrivastava00&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
@@ -86,7 +86,7 @@
 
 ---
 
-## 🐍 Contribution Snake
+##  Contribution Snake
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/tanishkasrivastava00/tanishkasrivastava00/output/github-contribution-grid-snake-dark.svg" />
@@ -94,7 +94,7 @@
 
 ---
 
-## 📫 Let's Connect
+##  Let's Connect
 
 <p align="center">
   <a href="https://www.linkedin.com/in/tanishka-srivastava-4641a7316/">
